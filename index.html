@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="ru" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHPOKERSI — VPN Control Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Babel для запуска JS кода в браузере без сборки -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #050505;
+            color: #fafafa;
+        }
+        .chpok-gradient {
+            background: radial-gradient(circle at 50% -20%, #2e1065 0%, #050505 60%);
+        }
+        .glass-card {
+            background: rgba(15, 15, 20, 0.7);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .animate-shake {
+            animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-1px, 0, 0); }
+            20%, 80% { transform: translate3d(2px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+            40%, 60% { transform: translate3d(4px, 0, 0); }
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #1f1f23; border-radius: 10px; }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^18",
+    "react-dom": "https://esm.sh/react-dom@^18",
+    "lucide-react": "https://esm.sh/lucide-react@^0.263.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="chpok-gradient min-h-screen">
+    <div id="root"></div>
+    <!-- Тип text/babel позволяет запускать код React в браузере -->
+    <script type="babel" data-type="module" src="index.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
